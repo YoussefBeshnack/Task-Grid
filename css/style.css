@@ -1,0 +1,213 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600&display=swap');
+
+/* Reset */
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+/* -------------------------- */
+
+/* Root */
+:root {
+    /* Primary */
+    --purple-50: hsl(260, 100%, 95%);
+    --purple-300: hsl(264, 82%, 80%);
+    --pruple-500: hsl(263, 55%, 52%);
+
+    /* Neutral */
+    --white: #fff;
+    --grey-100: hsl(214, 17%, 92%);
+    --grey-200: hsl(0, 0%, 81%);
+    --grey-400: hsl(224, 10%, 45%);
+    --grey-500: hsl(217, 19%, 35%);
+    --dark-blue: hsl(219, 29%, 14%);
+    --black: hsl(0, 0%, 7%);
+
+    /* Font Weight */
+    --heavy: 600;
+    --normal: 500;
+    --light: 400;
+}
+
+/* -------------------------- */
+
+/* Body */
+body {
+    background-color: hsl(213, 44%, 95%);
+    font-size: 1rem;
+    font-family: "Barlow Semi Condensed";
+}
+
+/* -------------------------- */
+
+/* Grid */
+.c1 {
+  margin: 10% 8%;
+  display: grid;
+  grid-template-areas: 
+    "one one two five"
+    "three four four five";
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1em;
+}
+
+.c1 > div {
+  border-radius: 7px;
+  padding: 1.8em;
+  color: var(--white);
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.c1 > div:nth-child(1) {
+  grid-area: one;
+  background-color: var(--pruple-500);
+}
+
+.c1 > div:nth-child(2) {
+  grid-area: two;
+  background-color: var(--grey-500);
+}
+
+.c1 > div:nth-child(3) {
+  grid-area: three;
+  background-color: var(--white);
+  color: var(--black);
+}
+
+.c1 > div:nth-child(4) {
+  grid-area: four;
+  background-color: var(--dark-blue);
+}
+
+.c1 > div:nth-child(5) {
+  grid-area: five;
+  background-color: var(--white);
+  color: var(--black);
+}
+
+/* Info */
+.info {
+    margin-bottom: 1em;
+}
+
+.info > div {
+    display: inline-block;
+}
+
+.info > img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 1em;
+}
+
+/* -------------------------- */
+
+/* General */
+.name {
+    font-weight: var(--normal);
+    color: var(--white);
+    font-size: 0.95rem;
+}
+
+.rank {
+    font-weight: var(--light);
+    color: var(--grey-200);
+    font-size: 0.78rem;
+}
+
+.context {
+    font-weight: bold;
+    margin-bottom: 1em;
+    font-size: 1.5rem;
+    color: var(--white);
+}
+
+.message {
+    font-weight: var(--light);
+    font-size: 0.96rem;
+    color: var(--grey-200);
+}
+
+/* -------------------------- */
+
+/* 1st Unique */
+.c1 > div:nth-child(1) .info > div > .name {
+    color: var(--purple-50);
+}
+
+.c1 > div:nth-child(1) .info > div > .rank {
+    color: var(--purple-300);
+}
+
+/* Context */
+.c1 > div:nth-child(1) .context {
+    color: var(--purple-50);
+}
+
+.c1 > div:nth-child(1) .message {
+    color: var(--purple-300);
+}
+
+/* -------------------------- */
+
+/* 3rd Unique */
+.c1 > div:nth-child(3) .info > div > .name {
+    color: var(--grey-500);
+}
+
+.c1 > div:nth-child(3) .info > div > .rank {
+    color: var(--grey-500);
+}
+
+/* Context */
+.c1 > div:nth-child(3) .context {
+    color: var(--grey-500);
+}
+
+.c1 > div:nth-child(3) .message {
+    color: var(--grey-500);
+}
+
+/* -------------------------- */
+
+/* 4th Unique */
+.c1 > div:nth-child(5) .info > div > .name {
+    color: var(--grey-500);
+}
+
+.c1 > div:nth-child(5) .info > div > .rank {
+    color: var(--grey-500);
+}
+
+/* Context */
+.c1 > div:nth-child(5) .context {
+    color: var(--grey-500);
+}
+
+.c1 > div:nth-child(5) .message {
+    color: var(--grey-500);
+}
+
+/* -------------------------- */
+
+/* Mobile */
+@media (max-width: 600px){
+    .c1 {
+    grid-template-areas: 
+      "one"
+      "two"
+      "three"
+      "four"
+      "five";
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Attribution */
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
