@@ -105,6 +105,12 @@ body {
     margin-right: 1em;
 }
 
+.c1 > div:nth-child(1) {
+    background-image: url(/images/bg-pattern-quotation.svg);
+    background-repeat: no-repeat;
+    background-position: top right 3rem;
+}
+
 /* -------------------------- */
 
 /* General */
@@ -206,8 +212,13 @@ body {
       "five";
     grid-template-columns: 1fr;
   }
+
+  .c1 > div:nth-child(1) {
+    background-image: none
+  }
 }
 
 /* Attribution */
 .attribution { font-size: 11px; text-align: center; }
+
 .attribution a { color: hsl(228, 45%, 44%); }
